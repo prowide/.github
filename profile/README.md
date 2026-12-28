@@ -22,9 +22,9 @@ We welcome contributions from the community! Whether you're fixing bugs, adding 
 
 ## Reporting Security Issues
 
-To report a security vulnerability in any Prowide project, please email
-**cybersecurity@prowidesoftware.com**. Please do not use public issues or
-discussions for security reports. See our
+To report a security vulnerability in any Prowide project, please use our
+[vulnerability report form](https://www.prowidesoftware.com/report-vulnerability).
+Please do not use public issues or discussions for security reports. See our
 [security policy](https://github.com/prowide/.github/blob/main/SECURITY.md).
 
 ## Support and Services
